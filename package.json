@@ -1,0 +1,12 @@
+{
+  "name": "digital-lie-detector",
+  "version": "1.0.0",
+  "description": "Minimal lie detector web app served by Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4"
+  }
+}
